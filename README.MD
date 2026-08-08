@@ -1,4 +1,4 @@
-# Hi 👋, I'm Your Name
+# Hi 👋, I'm saina
 
 ### 🚀 Full-Stack Developer | 💻 Tech Enthusiast | 🌱 Lifelong Learner
 
@@ -11,7 +11,7 @@ Welcome to my GitHub profile! I'm passionate about building applications, learni
 - 🔭 I’m currently working on **Your Project**
 - 🌱 I’m currently learning **React, Node.js, Python**
 - 💬 Ask me about **JavaScript, React, Git, GitHub**
-- 📫 How to reach me: **your.email@example.com**
+- 📫 How to reach me: vhorasaina9@gmail.com
 - ⚡ Fun fact: **I love coding and learning new things!**
 
 ---
@@ -47,14 +47,14 @@ Welcome to my GitHub profile! I'm passionate about building applications, learni
 
 **Tech Stack:** React, Node.js, MongoDB
 
-[View Project](https://github.com/yourusername/project-name)
+[View Project](https://github.com/saina23-bit/project-name)
 
 ### 🔹 Project Name
 > Short description of your project.
 
 **Tech Stack:** Python, Flask, MySQL
 
-[View Project](https://github.com/yourusername/project-name)
+[View Project](https://github.com/saina23-bit/project-name)
 
 ---
 
@@ -68,10 +68,10 @@ Welcome to my GitHub profile! I'm passionate about building applications, learni
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/saina23-bit)
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saina23-bit)
 
 ---
 
-⭐️ From [YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+⭐️ From [YOUR_USERNAME](https://github.com/saina23-bit)
